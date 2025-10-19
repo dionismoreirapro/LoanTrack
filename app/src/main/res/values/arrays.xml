@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="nomes_itens">
+        <item>Furadeira Bosch</item>
+        <item>Livro: Dom Casmurro</item>
+        <item>PlayStation 5</item>
+        <item>Chave de Fenda</item>
+        <item>Notebook Dell</item>
+        <item>Bicicleta Caloi</item>
+        <item>Camera Canon</item>
+        <item>Fone de Ouvido Sony</item>
+        <item>Jogo: The Last of Us</item>
+        <item>Martelo</item>
+    </string-array>
+
+    <string-array name="categorias">
+        <item>Ferramenta</item>
+        <item>Livro</item>
+        <item>Eletrônico</item>
+        <item>Ferramenta</item>
+        <item>Eletrônico</item>
+        <item>Esporte</item>
+        <item>Eletrônico</item>
+        <item>Eletrônico</item>
+        <item>Jogo</item>
+        <item>Ferramenta</item>
+    </string-array>
+
+    <string-array name="descricoes">
+        <item>Furadeira profissional com 500W de potência</item>
+        <item>Clássico da literatura brasileira</item>
+        <item>Console de última geração com 1TB</item>
+        <item>Chave de fenda profissional</item>
+        <item>Notebook i5, 8GB RAM, 256GB SSD</item>
+        <item>Bicicleta aro 29, 21 marchas</item>
+        <item>Camera DSLR 24MP com lente 18-55mm</item>
+        <item>Fone Bluetooth com cancelamento de ruído</item>
+        <item>Jogo para PlayStation 4/5</item>
+        <item>Martelo de aço inoxidável</item>
+    </string-array>
+</resources>

@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">LoanTrack - Controle de Empréstimos</string>
+
+    <!-- MainActivity -->
+    <string name="titulo_lista">Meus Itens</string>
+    <string name="menu_adicionar">Adicionar</string>
+    <string name="menu_sobre">Sobre</string>
+    <string name="action_mode_titulo">Opções: %s</string>
+    <string name="item_excluido">Item excluído com sucesso</string>
+    <string name="item_adicionado">Item adicionado com sucesso</string>
+    <string name="item_atualizado">Item atualizado com sucesso</string>
+
+    <!-- CadastroItemActivity -->
+    <string name="titulo_novo_item">Novo Item</string>
+    <string name="titulo_editar_item">Editar Item</string>
+    <string name="label_nome_item">Nome do Item*</string>
+    <string name="hint_nome_item">Digite o nome do item</string>
+    <string name="label_categoria">Categoria*</string>
+    <string name="label_estado">Estado do Item*</string>
+    <string name="label_emprestavel">Item disponível para empréstimo</string>
+    <string name="label_descricao">Descrição</string>
+    <string name="hint_descricao">Descreva o item (opcional)</string>
+    <string name="menu_salvar">Salvar</string>
+    <string name="menu_limpar">Limpar</string>
+    <string name="formulario_limpo">Formulário limpo</string>
+    <string name="erro_nome_vazio">Preencha o nome do item</string>
+    <string name="erro_categoria_vazia">Selecione uma categoria</string>
+    <string name="erro_estado_vazio">Selecione o estado do item</string>
+
+    <!-- SobreActivity -->
+    <string name="titulo_sobre">Sobre o App</string>
+    <string name="sobre_universidade">Universidade Tecnológica Federal do Paraná</string>
+    <string name="sobre_desenvolvedor">Informações do Desenvolvedor</string>
+    <string name="sobre_nome">Nome: Seu Nome Completo</string>
+    <string name="sobre_curso">Curso: Tecnologia em Análise e Desenvolvimento de Sistemas</string>
+    <string name="sobre_email">Email: seu.email@alunos.utfpr.edu.br</string>
+    <string name="sobre_app">Sobre o Aplicativo</string>
+    <string name="sobre_descricao">O LoanTrack é um aplicativo para gerenciar empréstimos de itens pessoais. Permite cadastrar itens, controlar quem pegou emprestado e receber lembretes de devolução.</string>
+    <string name="sobre_versao">Versão 1.0</string>
+
+    <!-- Configurações -->
+    <string name="config_titulo">Configurações</string>
+    <string name="config_ordenacao">Ordenação dos Itens</string>
+    <string name="config_ordenacao_padrao">Padrão (Data de Criação)</string>
+    <string name="config_ordenacao_nome">Por Nome (A-Z)</string>
+    <string name="config_ordenacao_categoria">Por Categoria</string>
+    <string name="config_sugestoes">Sugerir Preenchimento</string>
+    <string name="config_sugestoes_sumario">Mostrar sugestões ao digitar</string>
+    <string name="config_modo_noturno">Modo Noturno</string>
+    <string name="config_modo_noturno_sumario">Interface com cores escuras</string>
+    <string name="config_destaques">Destacar Itens Emprestáveis</string>
+    <string name="config_destaques_sumario">Marcar itens disponíveis</string>
+
+    <string name="menu_configuracoes">Configurações</string>
+
+    <!-- Toast e Mensagens -->
+    <string name="config_salvas">Configurações salvas</string>
+    <string name="config_padrao_restaurado">Configurações padrão restauradas</string>
+
+    <string-array name="categorias_itens">
+        <item>Selecione uma categoria</item>
+        <item>Ferramenta</item>
+        <item>Livro</item>
+        <item>Eletrônico</item>
+        <item>Jogo</item>
+        <item>Esporte</item>
+        <item>Outros</item>
+    </string-array>
+
+    <string-array name="estados">
+        <item>@string/estado_novo</item>
+        <item>@string/estado_usado</item>
+        <item>@string/estado_precario</item>
+    </string-array>
+
+    <string name="estado_novo">Novo</string>
+    <string name="estado_usado">Usado em bom estado</string>
+    <string name="estado_precario">Precisa de reparos</string>
+    <string name="exclusao_cancelada">Exclusão cancelada</string>
+    <string name="confirmar_exclusao_titulo">Confirmar exclusão</string>
+    <string name="confirmar_exclusao_mensagem">Deseja realmente excluir o item %1$s?</string>
+
+    <string-array name="opcoes_ordenacao">
+        <item>Padrão (Data de Criação)</item>
+        <item>Por Nome (A-Z)</item>
+        <item>Por Categoria</item>
+    </string-array>
+</resources>
